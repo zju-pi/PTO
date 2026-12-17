@@ -15,13 +15,6 @@ and the single-reward FLUX.1-dev training and evaluation pipeline with HPS-v2.1.
 The four-GPU reimplementation has not been validated end to end against the
 paper results. The original prompt splits and trained checkpoints are not included.
 
-## Qualitative results
-
-![FLUX.1-dev and six alignment runs on five shared prompts](assets/comparison.jpg)
-
-All columns use the same prompts. A dagger (†) marks checkpoints released
-by the original authors.
-
 ## Quick start
 
 Use Python 3.11 to run the CPU tests without downloading model weights.
