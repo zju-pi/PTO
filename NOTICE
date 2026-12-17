@@ -1,0 +1,7 @@
+Pairwise Trajectory Optimization
+
+This reference implementation follows the method in the accompanying paper.
+The training design draws on DanceGRPO and FastVideo. The upstream Apache
+License 2.0 text is provided in LICENSES/Apache-2.0.txt for attribution.
+External dependencies, datasets and model weights retain their own terms.
+No license for the new code is granted by this notice.

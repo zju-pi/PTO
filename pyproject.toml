@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pto-trajectory"
+version = "0.1.0"
+description = "Pairwise trajectory optimization for deterministic flow sampling"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.5.1,<2.7", "numpy>=1.26,<2"]
+
+[project.optional-dependencies]
+flux = [
+  "torch==2.6.0", "torchvision==0.21.0", "diffusers==0.36.0",
+  "transformers==4.46.1", "accelerate==1.2.1", "huggingface-hub>=0.34,<1",
+  "safetensors>=0.4.5", "sentencepiece", "protobuf>=3.20.3,<4",
+  "hpsv2==1.2.0", "pillow>=10", "timm>=1.0,<1.1"
+]
+dev = ["ruff==0.9.10"]
+
+[tool.setuptools]
+packages = ["pto"]
